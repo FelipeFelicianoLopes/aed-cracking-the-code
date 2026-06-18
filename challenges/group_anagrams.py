@@ -7,8 +7,8 @@ def group_anagrams(words: list[str]) -> list[list[str]]:
         if chave not in grupos:
             grupos[chave] = []
 
+
+
         grupos[chave].append(palavra)
 
     return list(grupos.values())
-   
-    
